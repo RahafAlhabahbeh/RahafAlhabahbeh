@@ -1,8 +1,4 @@
 <!-- Banner -->
-<p align="center">
-  <img src="YOUR_BANNER_LINK_HERE" alt="Rahaf Al-Habahbeh Banner" width="100%">
-</p>
-
 <h1 align="center">Hi there, I'm Rahaf 🌷</h1>
 <h3 align="center">Aspiring Software Developer | Problem Solver | Creative Thinker</h3>
 
